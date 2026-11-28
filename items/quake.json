@@ -1,0 +1,1024 @@
+[
+ {
+  "name": "Jump",
+  "type": "toggle",
+  "img": "images/items/jump.png",
+  "codes": "jump",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Dive",
+  "type": "toggle",
+  "img": "images/items/dive.png",
+  "codes": "dive",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Run",
+  "type": "toggle",
+  "img": "images/items/run.png",
+  "codes": "run",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Rocket Jump",
+  "type": "toggle",
+  "img": "images/items/rocketjump.png",
+  "codes": "rocketjump",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Grenade Jump",
+  "type": "toggle",
+  "img": "images/items/grenadejump.png",
+  "codes": "grenadejump",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Door",
+  "type": "toggle",
+  "img": "images/items/door.png",
+  "codes": "door",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Button",
+  "type": "toggle",
+  "img": "images/items/button.png",
+  "codes": "button",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Shoot Switch",
+  "type": "toggle",
+  "img": "images/items/shootswitch.png",
+  "codes": "shootswitch",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Grenade Damage Remover",
+  "type": "toggle",
+  "img": "images/items/grenadedmgremover.png",
+  "codes": "grenadedmgremover",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Rocket Damage Remover",
+  "type": "toggle",
+  "img": "images/items/rocketdmgremover.png",
+  "codes": "rocketdmgremover",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "Super Shotgun",
+  "type": "consumable",
+  "img": "images/items/supershotgun.png",
+  "codes": "supershotgun",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Nailgun",
+  "type": "consumable",
+  "img": "images/items/nailgun.png",
+  "codes": "nailgun",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Super Nailgun",
+  "type": "consumable",
+  "img": "images/items/supernailgun.png",
+  "codes": "supernailgun",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Grenade Launcher",
+  "type": "consumable",
+  "img": "images/items/grenadelauncher.png",
+  "codes": "grenadelauncher",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Rocket Launcher",
+  "type": "consumable",
+  "img": "images/items/rocketlauncher.png",
+  "codes": "rocketlauncher",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Thunderbolt",
+  "type": "consumable",
+  "img": "images/items/thunderbolt.png",
+  "codes": "thunderbolt",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Quad Damage",
+  "type": "consumable",
+  "img": "images/items/quad.png",
+  "codes": "quad",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Invulnerability",
+  "type": "consumable",
+  "img": "images/items/invuln.png",
+  "codes": "invuln",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Biosuit",
+  "type": "consumable",
+  "img": "images/items/biosuit.png",
+  "codes": "biosuit",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Invisibility",
+  "type": "consumable",
+  "img": "images/items/invis.png",
+  "codes": "invis",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Backpack",
+  "type": "consumable",
+  "img": "images/items/backpack.png",
+  "codes": "backpack",
+  "min_quantity": 0,
+  "max_quantity": 99,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Small Medkit",
+  "type": "consumable",
+  "img": "images/items/smallmedkit.png",
+  "codes": "smallmedkit",
+  "min_quantity": 0,
+  "max_quantity": 999,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Large Medkit",
+  "type": "consumable",
+  "img": "images/items/largemedkit.png",
+  "codes": "largemedkit",
+  "min_quantity": 0,
+  "max_quantity": 999,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Megahealth",
+  "type": "consumable",
+  "img": "images/items/megahealth.png",
+  "codes": "megahealth",
+  "min_quantity": 0,
+  "max_quantity": 999,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Exit goal items",
+  "type": "consumable",
+  "img": "images/items/goal_exit.png",
+  "codes": "goal_exit",
+  "min_quantity": 0,
+  "max_quantity": 999,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Secret goal items",
+  "type": "consumable",
+  "img": "images/items/goal_secret.png",
+  "codes": "goal_secret",
+  "min_quantity": 0,
+  "max_quantity": 999,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Boss goal items",
+  "type": "consumable",
+  "img": "images/items/goal_boss.png",
+  "codes": "goal_boss",
+  "min_quantity": 0,
+  "max_quantity": 999,
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "overlay_font_size": 14,
+  "overlay_background": "#000000"
+ },
+ {
+  "name": "Logic Difficulty",
+  "type": "progressive",
+  "allow_disabled": false,
+  "loop": true,
+  "initial_stage_idx": 1,
+  "stages": [
+   {
+    "name": "Logic Difficulty: EASY",
+    "img": "images/items/setting_logic_0.png",
+    "codes": "setting_logic",
+    "inherit_codes": false
+   },
+   {
+    "name": "Logic Difficulty: MED",
+    "img": "images/items/setting_logic_1.png",
+    "codes": "setting_logic_1",
+    "inherit_codes": false
+   },
+   {
+    "name": "Logic Difficulty: HARD",
+    "img": "images/items/setting_logic_2.png",
+    "codes": "setting_logic_2",
+    "inherit_codes": false
+   },
+   {
+    "name": "Logic Difficulty: EXTR",
+    "img": "images/items/setting_logic_3.png",
+    "codes": "setting_logic_3",
+    "inherit_codes": false
+   }
+  ]
+ },
+ {
+  "name": "Difficulty (heal scaling)",
+  "type": "progressive",
+  "allow_disabled": false,
+  "loop": true,
+  "initial_stage_idx": 1,
+  "stages": [
+   {
+    "name": "Difficulty (heal scaling): x1",
+    "img": "images/items/setting_health_0.png",
+    "codes": "setting_health",
+    "inherit_codes": false
+   },
+   {
+    "name": "Difficulty (heal scaling): x1/2",
+    "img": "images/items/setting_health_1.png",
+    "codes": "setting_health_1",
+    "inherit_codes": false
+   },
+   {
+    "name": "Difficulty (heal scaling): x1/4",
+    "img": "images/items/setting_health_2.png",
+    "codes": "setting_health_2",
+    "inherit_codes": false
+   },
+   {
+    "name": "Difficulty (heal scaling): x1/8",
+    "img": "images/items/setting_health_3.png",
+    "codes": "setting_health_3",
+    "inherit_codes": false
+   }
+  ]
+ },
+ {
+  "name": "Skill Level",
+  "type": "progressive",
+  "allow_disabled": false,
+  "loop": true,
+  "initial_stage_idx": 1,
+  "stages": [
+   {
+    "name": "Skill Level: EASY",
+    "img": "images/items/setting_skill_0.png",
+    "codes": "setting_skill",
+    "inherit_codes": false
+   },
+   {
+    "name": "Skill Level: NORM",
+    "img": "images/items/setting_skill_1.png",
+    "codes": "setting_skill_1",
+    "inherit_codes": false
+   },
+   {
+    "name": "Skill Level: HARD",
+    "img": "images/items/setting_skill_2.png",
+    "codes": "setting_skill_2",
+    "inherit_codes": false
+   },
+   {
+    "name": "Skill Level: NMARE",
+    "img": "images/items/setting_skill_3.png",
+    "codes": "setting_skill_3",
+    "inherit_codes": false
+   }
+  ]
+ },
+ {
+  "name": "Unlock Abilities",
+  "type": "toggle",
+  "img": "images/items/setting_unlock_abilities.png",
+  "codes": "setting_unlock_abilities",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "Unlock Interaction",
+  "type": "toggle",
+  "img": "images/items/setting_unlock_interact.png",
+  "codes": "setting_unlock_interact",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "Unlock Damage Removal",
+  "type": "toggle",
+  "img": "images/items/setting_damage_remover.png",
+  "codes": "setting_damage_remover",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "Episode 1 enabled",
+  "type": "toggle",
+  "img": "images/items/setting_ep1.png",
+  "codes": "setting_ep1",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "Episode 2 enabled",
+  "type": "toggle",
+  "img": "images/items/setting_ep2.png",
+  "codes": "setting_ep2",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "Episode 3 enabled",
+  "type": "toggle",
+  "img": "images/items/setting_ep3.png",
+  "codes": "setting_ep3",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "Episode 4 enabled",
+  "type": "toggle",
+  "img": "images/items/setting_ep4.png",
+  "codes": "setting_ep4",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "Episode 5 enabled",
+  "type": "toggle",
+  "img": "images/items/setting_ep5.png",
+  "codes": "setting_ep5",
+  "disabled_img_mods": "@disabled,brightness|0.3",
+  "initial_active_state": true
+ },
+ {
+  "name": "E1M1 The Slipgate Complex - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m1_unlock.png",
+  "codes": "e1m1_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M2 Castle Of The Damned - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m2_unlock.png",
+  "codes": "e1m2_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M2 Castle Of The Damned - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e1m2_silver.png",
+  "codes": "e1m2_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M3 The Necropolis - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m3_unlock.png",
+  "codes": "e1m3_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M3 The Necropolis - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e1m3_gold.png",
+  "codes": "e1m3_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M4 The Grisly Grotto - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m4_unlock.png",
+  "codes": "e1m4_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M4 The Grisly Grotto - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e1m4_silver.png",
+  "codes": "e1m4_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M5 Gloom Keep - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m5_unlock.png",
+  "codes": "e1m5_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M5 Gloom Keep - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e1m5_silver.png",
+  "codes": "e1m5_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M5 Gloom Keep - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e1m5_gold.png",
+  "codes": "e1m5_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M6 The Door To Chthon - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m6_unlock.png",
+  "codes": "e1m6_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M6 The Door To Chthon - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e1m6_silver.png",
+  "codes": "e1m6_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M6 The Door To Chthon - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e1m6_gold.png",
+  "codes": "e1m6_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M7 The House of Chthon - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m7_unlock.png",
+  "codes": "e1m7_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M8 Ziggurat Vertigo - Unlock",
+  "type": "toggle",
+  "img": "images/items/e1m8_unlock.png",
+  "codes": "e1m8_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E1M8 Ziggurat Vertigo - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e1m8_silver.png",
+  "codes": "e1m8_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M1 The Installation - Unlock",
+  "type": "toggle",
+  "img": "images/items/e2m1_unlock.png",
+  "codes": "e2m1_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M1 The Installation - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e2m1_silver.png",
+  "codes": "e2m1_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M1 The Installation - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e2m1_gold.png",
+  "codes": "e2m1_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M2 The Ogre Citadel - Unlock",
+  "type": "toggle",
+  "img": "images/items/e2m2_unlock.png",
+  "codes": "e2m2_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M2 The Ogre Citadel - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e2m2_gold.png",
+  "codes": "e2m2_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M3 The Crypt Of Decay - Unlock",
+  "type": "toggle",
+  "img": "images/items/e2m3_unlock.png",
+  "codes": "e2m3_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M3 The Crypt Of Decay - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e2m3_gold.png",
+  "codes": "e2m3_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M4 The Ebon Fortress - Unlock",
+  "type": "toggle",
+  "img": "images/items/e2m4_unlock.png",
+  "codes": "e2m4_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M4 The Ebon Fortress - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e2m4_silver.png",
+  "codes": "e2m4_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M4 The Ebon Fortress - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e2m4_gold.png",
+  "codes": "e2m4_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M5 The Wizard's Manse - Unlock",
+  "type": "toggle",
+  "img": "images/items/e2m5_unlock.png",
+  "codes": "e2m5_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M5 The Wizard's Manse - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e2m5_gold.png",
+  "codes": "e2m5_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M6 The Dismal Oubliette - Unlock",
+  "type": "toggle",
+  "img": "images/items/e2m6_unlock.png",
+  "codes": "e2m6_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M6 The Dismal Oubliette - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e2m6_gold.png",
+  "codes": "e2m6_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M7 The Underearth - Unlock",
+  "type": "toggle",
+  "img": "images/items/e2m7_unlock.png",
+  "codes": "e2m7_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E2M7 The Underearth - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e2m7_gold.png",
+  "codes": "e2m7_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M1 Termination Central - Unlock",
+  "type": "toggle",
+  "img": "images/items/e3m1_unlock.png",
+  "codes": "e3m1_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M1 Termination Central - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e3m1_gold.png",
+  "codes": "e3m1_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M2 The Vaults of Zin - Unlock",
+  "type": "toggle",
+  "img": "images/items/e3m2_unlock.png",
+  "codes": "e3m2_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M2 The Vaults of Zin - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e3m2_silver.png",
+  "codes": "e3m2_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M2 The Vaults of Zin - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e3m2_gold.png",
+  "codes": "e3m2_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M3 The Tomb of Terror - Unlock",
+  "type": "toggle",
+  "img": "images/items/e3m3_unlock.png",
+  "codes": "e3m3_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M3 The Tomb of Terror - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e3m3_silver.png",
+  "codes": "e3m3_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M4 Satan's Dark Delight - Unlock",
+  "type": "toggle",
+  "img": "images/items/e3m4_unlock.png",
+  "codes": "e3m4_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M5 The Wind Tunnels - Unlock",
+  "type": "toggle",
+  "img": "images/items/e3m5_unlock.png",
+  "codes": "e3m5_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M6 Chambers of Torment - Unlock",
+  "type": "toggle",
+  "img": "images/items/e3m6_unlock.png",
+  "codes": "e3m6_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M6 Chambers of Torment - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e3m6_silver.png",
+  "codes": "e3m6_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M6 Chambers of Torment - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e3m6_gold.png",
+  "codes": "e3m6_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E3M7 The Haunted Halls - Unlock",
+  "type": "toggle",
+  "img": "images/items/e3m7_unlock.png",
+  "codes": "e3m7_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M1 The Sewage System - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m1_unlock.png",
+  "codes": "e4m1_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M1 The Sewage System - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e4m1_gold.png",
+  "codes": "e4m1_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M2 The Tower of Despair - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m2_unlock.png",
+  "codes": "e4m2_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M2 The Tower of Despair - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e4m2_silver.png",
+  "codes": "e4m2_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M3 The Elder God Shrine - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m3_unlock.png",
+  "codes": "e4m3_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M3 The Elder God Shrine - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e4m3_silver.png",
+  "codes": "e4m3_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M3 The Elder God Shrine - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e4m3_gold.png",
+  "codes": "e4m3_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M4 The Palace of Hate - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m4_unlock.png",
+  "codes": "e4m4_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M4 The Palace of Hate - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e4m4_silver.png",
+  "codes": "e4m4_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M5 Hell's Atrium - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m5_unlock.png",
+  "codes": "e4m5_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M5 Hell's Atrium - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e4m5_silver.png",
+  "codes": "e4m5_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M5 Hell's Atrium - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e4m5_gold.png",
+  "codes": "e4m5_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M6 The Pain Maze - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m6_unlock.png",
+  "codes": "e4m6_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M6 The Pain Maze - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e4m6_silver.png",
+  "codes": "e4m6_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M6 The Pain Maze - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e4m6_gold.png",
+  "codes": "e4m6_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M7 Azure Agony - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m7_unlock.png",
+  "codes": "e4m7_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M7 Azure Agony - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e4m7_silver.png",
+  "codes": "e4m7_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M8 The Nameless City - Unlock",
+  "type": "toggle",
+  "img": "images/items/e4m8_unlock.png",
+  "codes": "e4m8_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M8 The Nameless City - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e4m8_silver.png",
+  "codes": "e4m8_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E4M8 The Nameless City - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e4m8_gold.png",
+  "codes": "e4m8_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M1 The Military Base - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5m1_unlock.png",
+  "codes": "e5m1_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M1 The Military Base - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e5m1_silver.png",
+  "codes": "e5m1_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M2 The Power Supply - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5m2_unlock.png",
+  "codes": "e5m2_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M2 The Power Supply - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e5m2_gold.png",
+  "codes": "e5m2_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M3 The Dark Days - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5m3_unlock.png",
+  "codes": "e5m3_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M3 The Dark Days - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e5m3_silver.png",
+  "codes": "e5m3_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M3 The Dark Days - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e5m3_gold.png",
+  "codes": "e5m3_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M4 The Catacombs - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5m4_unlock.png",
+  "codes": "e5m4_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M4 The Catacombs - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e5m4_silver.png",
+  "codes": "e5m4_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M5 The Stronghold - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5m5_unlock.png",
+  "codes": "e5m5_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M5 The Stronghold - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e5m5_gold.png",
+  "codes": "e5m5_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M6 The Underworld - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5m6_unlock.png",
+  "codes": "e5m6_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M6 The Underworld - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e5m6_silver.png",
+  "codes": "e5m6_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M6 The Underworld - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e5m6_gold.png",
+  "codes": "e5m6_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M7 The Otherworld - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5m7_unlock.png",
+  "codes": "e5m7_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M7 The Otherworld - Silver Key",
+  "type": "toggle",
+  "img": "images/items/e5m7_silver.png",
+  "codes": "e5m7_silver",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5M7 The Otherworld - Gold Key",
+  "type": "toggle",
+  "img": "images/items/e5m7_gold.png",
+  "codes": "e5m7_gold",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "START_ID1 Introduction - Unlock",
+  "type": "toggle",
+  "img": "images/items/start_id1_unlock.png",
+  "codes": "start_id1_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "END Shub-Niggurath's Pit - Unlock",
+  "type": "toggle",
+  "img": "images/items/end_unlock.png",
+  "codes": "end_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "START_DOPA Dimension of the Past - Unlock",
+  "type": "toggle",
+  "img": "images/items/start_dopa_unlock.png",
+  "codes": "start_dopa_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ },
+ {
+  "name": "E5END The Year Zero - Unlock",
+  "type": "toggle",
+  "img": "images/items/e5end_unlock.png",
+  "codes": "e5end_unlock",
+  "disabled_img_mods": "@disabled,brightness|0.3"
+ }
+]

@@ -1,0 +1,19 @@
+# Never commit game data
+*.pak
+*.PAK
+*.bsp
+*.BSP
+*.wad
+*.WAD
+id1/
+dopa/
+
+# Built release zips go on the GitHub Releases page, not in the repo
+release/
+*.zip
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

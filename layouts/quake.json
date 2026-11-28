@@ -1,0 +1,1015 @@
+{
+ "tracker_default": {
+  "type": "container",
+  "background": "#000000",
+  "content": {
+   "type": "dock",
+   "dropshadow": true,
+   "content": [
+    {
+     "type": "dock",
+     "dock": "bottom",
+     "background": "#000000",
+     "content": [
+      {
+       "type": "array",
+       "dock": "left",
+       "orientation": "horizontal",
+       "content": [
+        {
+         "type": "group",
+         "header": "Weapons",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "supershotgun"
+           ],
+           [
+            "nailgun"
+           ],
+           [
+            "supernailgun"
+           ],
+           [
+            "grenadelauncher"
+           ],
+           [
+            "rocketlauncher"
+           ],
+           [
+            "thunderbolt"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Abilities",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "jump",
+            "dive"
+           ],
+           [
+            "run",
+            "rocketjump"
+           ],
+           [
+            "grenadejump",
+            "door"
+           ],
+           [
+            "button",
+            "shootswitch"
+           ],
+           [
+            "grenadedmgremover",
+            "rocketdmgremover"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "array",
+         "orientation": "vertical",
+         "content": [
+          {
+           "type": "group",
+           "header": "Items",
+           "header_background": "#202020",
+           "margin": "4,0",
+           "content": {
+            "type": "itemgrid",
+            "item_margin": "1,1",
+            "item_size": 32,
+            "rows": [
+             [
+              "quad",
+              "invuln"
+             ],
+             [
+              "biosuit",
+              "invis"
+             ],
+             [
+              "backpack",
+              "smallmedkit"
+             ],
+             [
+              "largemedkit",
+              "megahealth"
+             ]
+            ]
+           }
+          },
+          {
+           "type": "group",
+           "header": "Goal",
+           "header_background": "#202020",
+           "margin": "4,0",
+           "content": {
+            "type": "itemgrid",
+            "item_margin": "1,1",
+            "item_size": 32,
+            "rows": [
+             [
+              "goal_exit",
+              "goal_secret",
+              "goal_boss"
+             ]
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "type": "group",
+         "header": "Episode 1 Key and Level",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "e1m1_unlock",
+            "e1m2_unlock",
+            "e1m3_unlock",
+            "e1m4_unlock",
+            "e1m5_unlock"
+           ],
+           [
+            "",
+            "e1m2_silver",
+            "",
+            "e1m4_silver",
+            "e1m5_silver"
+           ],
+           [
+            "",
+            "",
+            "e1m3_gold",
+            "",
+            "e1m5_gold"
+           ],
+           [
+            "e1m6_unlock",
+            "e1m7_unlock",
+            "e1m8_unlock"
+           ],
+           [
+            "e1m6_silver",
+            "",
+            "e1m8_silver"
+           ],
+           [
+            "e1m6_gold",
+            "",
+            ""
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Episode 2 Key and Level",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "e2m1_unlock",
+            "e2m2_unlock",
+            "e2m3_unlock",
+            "e2m4_unlock",
+            "e2m5_unlock"
+           ],
+           [
+            "e2m1_silver",
+            "",
+            "",
+            "e2m4_silver",
+            ""
+           ],
+           [
+            "e2m1_gold",
+            "e2m2_gold",
+            "e2m3_gold",
+            "e2m4_gold",
+            "e2m5_gold"
+           ],
+           [
+            "e2m6_unlock",
+            "e2m7_unlock"
+           ],
+           [
+            "",
+            ""
+           ],
+           [
+            "e2m6_gold",
+            "e2m7_gold"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Episode 3 Key and Level",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "e3m1_unlock",
+            "e3m2_unlock",
+            "e3m3_unlock",
+            "e3m4_unlock",
+            "e3m5_unlock"
+           ],
+           [
+            "",
+            "e3m2_silver",
+            "e3m3_silver",
+            "",
+            ""
+           ],
+           [
+            "e3m1_gold",
+            "e3m2_gold",
+            "",
+            "",
+            ""
+           ],
+           [
+            "e3m6_unlock",
+            "e3m7_unlock"
+           ],
+           [
+            "e3m6_silver",
+            ""
+           ],
+           [
+            "e3m6_gold",
+            ""
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Episode 4 Key and Level",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "e4m1_unlock",
+            "e4m2_unlock",
+            "e4m3_unlock",
+            "e4m4_unlock",
+            "e4m5_unlock"
+           ],
+           [
+            "",
+            "e4m2_silver",
+            "e4m3_silver",
+            "e4m4_silver",
+            "e4m5_silver"
+           ],
+           [
+            "e4m1_gold",
+            "",
+            "e4m3_gold",
+            "",
+            "e4m5_gold"
+           ],
+           [
+            "e4m6_unlock",
+            "e4m7_unlock",
+            "e4m8_unlock"
+           ],
+           [
+            "e4m6_silver",
+            "e4m7_silver",
+            "e4m8_silver"
+           ],
+           [
+            "e4m6_gold",
+            "",
+            "e4m8_gold"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Episode 5 Key and Level",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "e5m1_unlock",
+            "e5m2_unlock",
+            "e5m3_unlock",
+            "e5m4_unlock",
+            "e5m5_unlock"
+           ],
+           [
+            "e5m1_silver",
+            "",
+            "e5m3_silver",
+            "e5m4_silver",
+            ""
+           ],
+           [
+            "",
+            "e5m2_gold",
+            "e5m3_gold",
+            "",
+            "e5m5_gold"
+           ],
+           [
+            "e5m6_unlock",
+            "e5m7_unlock"
+           ],
+           [
+            "e5m6_silver",
+            "e5m7_silver"
+           ],
+           [
+            "e5m6_gold",
+            "e5m7_gold"
+           ]
+          ]
+         }
+        },
+        {
+         "type": "group",
+         "header": "Hub / Finales",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "start_id1_unlock",
+            "end_unlock",
+            "start_dopa_unlock",
+            "e5end_unlock"
+           ]
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "type": "array",
+       "dock": "right",
+       "orientation": "horizontal",
+       "content": [
+        {
+         "type": "group",
+         "header": "Settings",
+         "header_background": "#202020",
+         "margin": "4,0",
+         "content": {
+          "type": "itemgrid",
+          "item_margin": "1,1",
+          "item_size": 32,
+          "rows": [
+           [
+            "setting_ep1",
+            "setting_ep2"
+           ],
+           [
+            "setting_ep3",
+            "setting_ep4"
+           ],
+           [
+            "setting_ep5",
+            "setting_logic"
+           ],
+           [
+            "setting_health",
+            "setting_skill"
+           ],
+           [
+            "setting_unlock_abilities",
+            "setting_unlock_interact"
+           ],
+           [
+            "setting_damage_remover"
+           ]
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tabbed",
+     "background": "#b85a00",
+     "tabs": [
+      {
+       "title": "Overworld",
+       "content": {
+        "type": "map",
+        "background": "#000000",
+        "maps": [
+         "quake_overworld"
+        ]
+       }
+      },
+      {
+       "title": "Episode 1",
+       "content": {
+        "type": "tabbed",
+        "background": "#b85a00",
+        "tabs": [
+         {
+          "title": "1-1 Slipgate Complex",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m1"
+           ]
+          }
+         },
+         {
+          "title": "1-2 Castle Of The Damned",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m2"
+           ]
+          }
+         },
+         {
+          "title": "1-3 Necropolis",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m3"
+           ]
+          }
+         },
+         {
+          "title": "1-4 Grisly Grotto",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m4"
+           ]
+          }
+         },
+         {
+          "title": "1-5 Gloom Keep",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m5"
+           ]
+          }
+         },
+         {
+          "title": "1-6 Door To Chthon",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m6"
+           ]
+          }
+         },
+         {
+          "title": "1-7 House of Chthon",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m7"
+           ]
+          }
+         },
+         {
+          "title": "1-8 Ziggurat Vertigo",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e1m8"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Episode 2",
+       "content": {
+        "type": "tabbed",
+        "background": "#b85a00",
+        "tabs": [
+         {
+          "title": "2-1 Installation",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e2m1"
+           ]
+          }
+         },
+         {
+          "title": "2-2 Ogre Citadel",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e2m2"
+           ]
+          }
+         },
+         {
+          "title": "2-3 Crypt Of Decay",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e2m3"
+           ]
+          }
+         },
+         {
+          "title": "2-4 Ebon Fortress",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e2m4"
+           ]
+          }
+         },
+         {
+          "title": "2-5 Wizard's Manse",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e2m5"
+           ]
+          }
+         },
+         {
+          "title": "2-6 Dismal Oubliette",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e2m6"
+           ]
+          }
+         },
+         {
+          "title": "2-7 Underearth",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e2m7"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Episode 3",
+       "content": {
+        "type": "tabbed",
+        "background": "#b85a00",
+        "tabs": [
+         {
+          "title": "3-1 Termination Central",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e3m1"
+           ]
+          }
+         },
+         {
+          "title": "3-2 Vaults of Zin",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e3m2"
+           ]
+          }
+         },
+         {
+          "title": "3-3 Tomb of Terror",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e3m3"
+           ]
+          }
+         },
+         {
+          "title": "3-4 Satan's Dark Delight",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e3m4"
+           ]
+          }
+         },
+         {
+          "title": "3-5 Wind Tunnels",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e3m5"
+           ]
+          }
+         },
+         {
+          "title": "3-6 Chambers of Torment",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e3m6"
+           ]
+          }
+         },
+         {
+          "title": "3-7 Haunted Halls",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e3m7"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Episode 4",
+       "content": {
+        "type": "tabbed",
+        "background": "#b85a00",
+        "tabs": [
+         {
+          "title": "4-1 Sewage System",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m1"
+           ]
+          }
+         },
+         {
+          "title": "4-2 Tower of Despair",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m2"
+           ]
+          }
+         },
+         {
+          "title": "4-3 Elder God Shrine",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m3"
+           ]
+          }
+         },
+         {
+          "title": "4-4 Palace of Hate",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m4"
+           ]
+          }
+         },
+         {
+          "title": "4-5 Hell's Atrium",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m5"
+           ]
+          }
+         },
+         {
+          "title": "4-6 Pain Maze",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m6"
+           ]
+          }
+         },
+         {
+          "title": "4-7 Azure Agony",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m7"
+           ]
+          }
+         },
+         {
+          "title": "4-8 Nameless City",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e4m8"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Episode 5",
+       "content": {
+        "type": "tabbed",
+        "background": "#b85a00",
+        "tabs": [
+         {
+          "title": "5-1 Military Base",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5m1"
+           ]
+          }
+         },
+         {
+          "title": "5-2 Power Supply",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5m2"
+           ]
+          }
+         },
+         {
+          "title": "5-3 Dark Days",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5m3"
+           ]
+          }
+         },
+         {
+          "title": "5-4 Catacombs",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5m4"
+           ]
+          }
+         },
+         {
+          "title": "5-5 Stronghold",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5m5"
+           ]
+          }
+         },
+         {
+          "title": "5-6 Underworld",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5m6"
+           ]
+          }
+         },
+         {
+          "title": "5-7 Otherworld",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5m7"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Hub & Finales",
+       "content": {
+        "type": "tabbed",
+        "background": "#b85a00",
+        "tabs": [
+         {
+          "title": "HUB Introduction",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_start_id1"
+           ]
+          }
+         },
+         {
+          "title": "END Shub-Niggurath's Pit",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_end"
+           ]
+          }
+         },
+         {
+          "title": "HUB5 Dimension of the Past",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_start_dopa"
+           ]
+          }
+         },
+         {
+          "title": "END5 Year Zero",
+          "content": {
+           "type": "map",
+           "background": "#000000",
+           "maps": [
+            "quake_e5end"
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "tracker_broadcast": {
+  "type": "array",
+  "orientation": "horizontal",
+  "background": "#000000",
+  "content": [
+   {
+    "type": "itemgrid",
+    "item_margin": "1,1",
+    "item_size": 32,
+    "rows": [
+     [
+      "supershotgun"
+     ],
+     [
+      "nailgun"
+     ],
+     [
+      "supernailgun"
+     ],
+     [
+      "grenadelauncher"
+     ],
+     [
+      "rocketlauncher"
+     ],
+     [
+      "thunderbolt"
+     ]
+    ]
+   },
+   {
+    "type": "itemgrid",
+    "item_margin": "1,1",
+    "item_size": 32,
+    "rows": [
+     [
+      "jump",
+      "dive"
+     ],
+     [
+      "run",
+      "rocketjump"
+     ],
+     [
+      "grenadejump",
+      "door"
+     ],
+     [
+      "button",
+      "shootswitch"
+     ],
+     [
+      "grenadedmgremover",
+      "rocketdmgremover"
+     ]
+    ]
+   },
+   {
+    "type": "itemgrid",
+    "item_margin": "1,1",
+    "item_size": 32,
+    "rows": [
+     [
+      "quad",
+      "invuln"
+     ],
+     [
+      "biosuit",
+      "invis"
+     ],
+     [
+      "backpack",
+      "smallmedkit"
+     ],
+     [
+      "largemedkit",
+      "megahealth"
+     ]
+    ]
+   },
+   {
+    "type": "itemgrid",
+    "item_margin": "1,1",
+    "item_size": 32,
+    "rows": [
+     [
+      "goal_exit",
+      "goal_secret",
+      "goal_boss"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,254 @@
+[
+ {
+  "name": "quake_overworld",
+  "img": "images/maps/quake_overworld.png",
+  "location_size": 34,
+  "location_border_thickness": 3
+ },
+ {
+  "name": "quake_e1m1",
+  "img": "images/maps/levels/e1m1.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e1m2",
+  "img": "images/maps/levels/e1m2.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e1m3",
+  "img": "images/maps/levels/e1m3.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e1m4",
+  "img": "images/maps/levels/e1m4.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e1m5",
+  "img": "images/maps/levels/e1m5.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e1m6",
+  "img": "images/maps/levels/e1m6.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e1m7",
+  "img": "images/maps/levels/e1m7.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e1m8",
+  "img": "images/maps/levels/e1m8.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e2m1",
+  "img": "images/maps/levels/e2m1.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e2m2",
+  "img": "images/maps/levels/e2m2.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e2m3",
+  "img": "images/maps/levels/e2m3.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e2m4",
+  "img": "images/maps/levels/e2m4.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e2m5",
+  "img": "images/maps/levels/e2m5.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e2m6",
+  "img": "images/maps/levels/e2m6.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e2m7",
+  "img": "images/maps/levels/e2m7.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e3m1",
+  "img": "images/maps/levels/e3m1.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e3m2",
+  "img": "images/maps/levels/e3m2.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e3m3",
+  "img": "images/maps/levels/e3m3.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e3m4",
+  "img": "images/maps/levels/e3m4.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e3m5",
+  "img": "images/maps/levels/e3m5.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e3m6",
+  "img": "images/maps/levels/e3m6.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e3m7",
+  "img": "images/maps/levels/e3m7.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m1",
+  "img": "images/maps/levels/e4m1.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m2",
+  "img": "images/maps/levels/e4m2.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m3",
+  "img": "images/maps/levels/e4m3.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m4",
+  "img": "images/maps/levels/e4m4.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m5",
+  "img": "images/maps/levels/e4m5.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m6",
+  "img": "images/maps/levels/e4m6.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m7",
+  "img": "images/maps/levels/e4m7.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e4m8",
+  "img": "images/maps/levels/e4m8.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5m1",
+  "img": "images/maps/levels/e5m1.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5m2",
+  "img": "images/maps/levels/e5m2.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5m3",
+  "img": "images/maps/levels/e5m3.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5m4",
+  "img": "images/maps/levels/e5m4.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5m5",
+  "img": "images/maps/levels/e5m5.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5m6",
+  "img": "images/maps/levels/e5m6.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5m7",
+  "img": "images/maps/levels/e5m7.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_start_id1",
+  "img": "images/maps/levels/start_id1.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_end",
+  "img": "images/maps/levels/end.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_start_dopa",
+  "img": "images/maps/levels/start_dopa.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ },
+ {
+  "name": "quake_e5end",
+  "img": "images/maps/levels/e5end.png",
+  "location_size": 11,
+  "location_border_thickness": 1
+ }
+]
