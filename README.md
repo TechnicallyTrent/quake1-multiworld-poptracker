@@ -12,6 +12,16 @@ the tracker drift until the pack is updated. Tested end to end on MultiworldGG.
 > Bethesda Softworks, ZeniMax Media, Microsoft or MachineGames. "Quake" is a trademark of its
 > owner. This pack contains no game files; you need your own copy of Quake to play.
 
+## Screenshots
+
+**Overworld:** every episode at a glance, one pin per level.
+
+![Overworld view showing all five episodes and the hub, with a pin per level](preview_01.png)
+
+**Level map:** E1M1 with a pin per check, the START and EXIT markers, and the coordinate grid.
+
+![E1M1 level map with check pins, START and EXIT markers, and coordinate grid](preview_02.png)
+
 ## Install
 1. Download `quake1_multiworld_poptracker-<version>.zip` from the
    [Releases](../../releases) page.
@@ -19,6 +29,17 @@ the tracker drift until the pack is updated. Tested end to end on MultiworldGG.
 3. In PopTracker, load **Quake 1 Multiworld (Episodes 1-5)**.
 
 Requires PopTracker 0.26.0 or newer.
+
+## Testing status
+
+| | Tested | Untested |
+| --- | --- | --- |
+| **Server** | MultiworldGG | Archipelago |
+| **Episodes** | Episodes 1–4 | Episode 5 (Dimension of the Past) |
+
+Episodes 1–4 were played through a full seed on MultiworldGG. Archipelago and Episode 5 should
+work, since they use the same apworld (1.2.3) and the same tracker logic, but they haven't been
+played end to end yet. Please open an issue if you find a problem.
 
 ## Use
 Click **AP** and connect with your server address and slot name. The pack:
@@ -29,6 +50,7 @@ Click **AP** and connect with your server address and slot name. The pack:
 
 It supports slots with basegame `quake` (Episodes 1–4) or `dopa` (Episode 5). Slots that use
 an expansion basegame aren't covered.
+
 
 ## Maps
 - **Overworld** – Episodes 1–5 and Hub & Finales as a 3×2 grid, one pin per level.
